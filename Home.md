@@ -1,2 +1,1 @@
-[FAQ](./FAQ)
-
+[FAQ](FAQ)
