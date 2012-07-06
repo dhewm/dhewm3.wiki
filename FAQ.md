@@ -2,21 +2,21 @@
 
 Data files for the original _Doom 3_, including the MD5 hash:
 <pre>
-MD5 (pak000.pk4) = 71b8d37b2444d3d86a36fd61783844fe
-MD5 (pak001.pk4) = 4bc4f3ba04ec2b4f4837be40e840a3c1
-MD5 (pak002.pk4) = fa84069e9642ad9aa4b49624150cc345
-MD5 (pak003.pk4) = f22d8464997924e4913e467e7d62d5fe
-MD5 (pak004.pk4) = 38561a3c73f93f2e6fd31abf1d4e9102
-MD5 (pak005.pk4) = 2afd4ece27d36393b7538d55a345b90d
-MD5 (pak006.pk4) = a6e7003fa9dcc75073dc02b56399b370
-MD5 (pak007.pk4) = 6319f086f930ec1618ab09b4c20c268c
-MD5 (pak008.pk4) = 28750b7841de9453eb335bad6841a2a5
+MD5 (base/pak000.pk4) = 71b8d37b2444d3d86a36fd61783844fe
+MD5 (base/pak001.pk4) = 4bc4f3ba04ec2b4f4837be40e840a3c1
+MD5 (base/pak002.pk4) = fa84069e9642ad9aa4b49624150cc345
+MD5 (base/pak003.pk4) = f22d8464997924e4913e467e7d62d5fe
+MD5 (base/pak004.pk4) = 38561a3c73f93f2e6fd31abf1d4e9102
+MD5 (base/pak005.pk4) = 2afd4ece27d36393b7538d55a345b90d
+MD5 (base/pak006.pk4) = a6e7003fa9dcc75073dc02b56399b370
+MD5 (base/pak007.pk4) = 6319f086f930ec1618ab09b4c20c268c
+MD5 (base/pak008.pk4) = 28750b7841de9453eb335bad6841a2a5
 </pre>
 
 And if you own the expansion pack _Resurrection of Evil_:
 <pre>
-MD5 (pak000.pk4) = a883fef0fd10aadeb73d34c462ff865d
-MD5 (pak001.pk4) = 06fc9be965e345587064056bf22236d2
+MD5 (d3xp/pak000.pk4) = a883fef0fd10aadeb73d34c462ff865d
+MD5 (d3xp/pak001.pk4) = 06fc9be965e345587064056bf22236d2
 </pre>
 
 Note that you have to patch your game to version v1.3.1 to obtain all files.
