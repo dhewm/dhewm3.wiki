@@ -28,15 +28,15 @@ Each mod keeps its data files in its own sub directory relative to the so called
 _dhewm 3_ tries to find the `BASEDIR` in the following order:
 
 For _Windows_:
-* Next to the binary _dhewm3.exe_
+* Next to the binary `dhewm3.exe`
 * The original _Doom 3_ installation directory (if you have installed the game from CD)
 
 For _*nix_:
-* The data directory which was configured at compile time. The default is _/usr/local/share/dhewm3_
-* The default _Doom 3_ installation directory _/usr/local/games/doom3_ (if you have installed the game from CD)
+* The data directory which was configured at compile time. The default is `/usr/local/share/dhewm3`
+* The default _Doom 3_ installation directory `/usr/local/games/doom3` (if you have installed the game from CD)
 
 For _OSX_:
-* The _Contents_ directory in the bundle
+* The `Contents` directory in the bundle
 
 ### Where do I find the config files and savegames?
 
