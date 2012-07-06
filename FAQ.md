@@ -21,6 +21,24 @@ MD5 (d3xp/pak001.pk4) = 06fc9be965e345587064056bf22236d2
 
 Note that you have to patch your game to version v1.3.1 to obtain all files.
 
+### Where do I need to put the game data files?
+
+Each mod keeps its data files in its own sub directory relative to the so called `BASEPATH`. For the original game the sub directory is named `base` and the expansion is named `d3xp`.
+
+_dhewm 3_ tries to find the `BASEDIR` in the following order:
+
+For _Windows_:
+* Next to the binary _dhewm3.exe_
+* The original _Doom 3_ installation directory (if you have installed the game from CD)
+
+For _*nix_:
+* The data directory which was configured at compile time. The default is _/usr/local/share/dhewm3_
+* The default _Doom 3_ installation directory _/usr/local/games/doom3_ (if you have installed the game from CD)
+
+For _OSX_:
+* The _Contents_ directory in the bundle
+
+
 ### The console key does not open the console. How to fix?
 This is a side effect of the move to SDL.
 Start the game once with the command line parameter: `+set in_kbd german`
