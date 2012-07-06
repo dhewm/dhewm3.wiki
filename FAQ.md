@@ -38,6 +38,17 @@ For _*nix_:
 For _OSX_:
 * The _Contents_ directory in the bundle
 
+### Where do I find the config files and savegames?
+
+For _Windows_:
+* `My Games\dhewm3` in your localized `My Documents`
+
+For _*nix_:
+* config files: `$XDG_CONFIG_HOME/dhewm3` (default: `$HOME/.config/dhewm3`)
+* savegames: `$XDG_DATA_HOME/dhewm3` (default: `$HOME/.local/share/dhewm3`)
+
+For _OSX_:
+* `Library/Application Support/dhewm3` in your home directory
 
 ### The console key does not open the console. How to fix?
 This is a side effect of the move to SDL.
