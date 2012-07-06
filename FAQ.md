@@ -38,6 +38,8 @@ For _*nix_:
 For _OSX_:
 * The `Contents` directory in the bundle
 
+Data files can also be placed in the savegame folder (see below). These will always take precedence over the paths listed above on all platforms.
+
 ### Where do I find the config files and savegames?
 
 For _Windows_:
