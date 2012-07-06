@@ -30,6 +30,7 @@ _dhewm 3_ tries to find the `BASEDIR` in the following order:
 For _Windows_:
 * Next to the binary `dhewm3.exe`
 * The original _Doom 3_ installation directory (if you have installed the game from CD)
+* The steam _Doom 3_ installation directory
 
 For _*nix_:
 * The data directory which was configured at compile time. The default is `/usr/local/share/dhewm3`
