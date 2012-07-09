@@ -33,7 +33,7 @@ For _Windows_:
 * The steam _Doom 3_ installation directory
 
 For _*nix_:
-* The data directory which was configured at compile time. The default is `/usr/local/share/dhewm3`
+* The data directory which was configured at compile time (`$CMAKE_INSTALL_PREFIX/share/dhewm3`; the default is `/usr/local/share/dhewm3`)
 * The default _Doom 3_ installation directory `/usr/local/games/doom3` (if you have installed the game from CD)
 
 For _OSX_:
