@@ -37,7 +37,7 @@ For _*nix_:
 * The default _Doom 3_ installation directory `/usr/local/games/doom3` (if you have installed the game from CD)
 
 For _OSX_:
-* The `Contents` directory in the bundle
+* The directory the bundle is in
 
 Data files can also be placed in the savegame folder (see below). These will always take precedence over the paths listed above on all platforms.
 
