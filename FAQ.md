@@ -19,6 +19,15 @@ MD5 (d3xp/pak000.pk4) = a883fef0fd10aadeb73d34c462ff865d
 MD5 (d3xp/pak001.pk4) = 06fc9be965e345587064056bf22236d2
 </pre>
 
+For testing with the demo_:
+<pre>
+MD5 (demo/pak000.pk4) = todetermine
+</pre>
+<p>Note that it is necessary to extract the archive into the base folder and rename the following:
+* base/guis/demo_mainmenu.gui -> base/guis/mainmenu.gui
+
+
+
 Note that you have to patch your game to version v1.3.1 to obtain all files.
 
 ### Where do I need to put the game data files?
