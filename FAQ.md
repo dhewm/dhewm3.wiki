@@ -23,10 +23,9 @@ For testing with the demo_:
 <pre>
 MD5 (demo/pak000.pk4) = todetermine
 </pre>
-<p>Note that it is necessary to extract the archive into the base folder and rename the following:
+Note that it is necessary to extract the archive into the base folder and rename the following:
 * base/guis/demo_mainmenu.gui -> base/guis/mainmenu.gui
-
-
+* Also the file /script/weapons_base.script needs to be modified to include new functions //Details 
 
 Note that you have to patch your game to version v1.3.1 to obtain all files.
 
