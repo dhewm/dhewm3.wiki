@@ -63,3 +63,7 @@ If your layout is not supported, file a bug. You need to mention the symbol code
 
 ### How do I enable the OpenAL EFX sound effects?
 Just enable `EAX 4.0 HD` in the system options.
+
+### Is the Demo Version of Doom3 supported?
+
+No.
