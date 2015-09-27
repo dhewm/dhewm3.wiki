@@ -57,7 +57,7 @@ For _OSX_:
 ### The console key does not open the console. How to fix?
 This is a side effect of the move to SDL.
 
-You can just open it by pressing `Shift` and `Escape`.
+You can just open it by pressing `Shift` and `Escape` at the same time.
 
 Or you start the game once with the command line parameter: `+set in_kbd german`
 and open it with the key below Escape (`^` on German layout, `~` on US layout, etc)
@@ -72,3 +72,10 @@ Just enable `EAX 4.0 HD` in the system options.
 ### Is the Demo Version of Doom3 supported?
 
 No.
+
+### The game freezes on startup
+
+This problem so far has only be observed with Chromebooks, I could imagine it happening on other ARM based devices as well, even though I couldn't figure out why exactly it happens (see https://github.com/dhewm/dhewm3/issues/102).
+It seems to hang while showing "loading menu".
+
+Anyway, **the workaround** is to start the game with `./dhewm3 +set in_tty 0`
