@@ -35,6 +35,7 @@ For _Windows_:
 For _*nix_:
 * The data directory which was configured at compile time (`$CMAKE_INSTALL_PREFIX/share/dhewm3`; the default is `/usr/local/share/dhewm3`)
 * The default _Doom 3_ installation directory `/usr/local/games/doom3` (if you have installed the game from CD)
+* Next to the binary `dhewm3`
 
 For _OSX_:
 * The directory the bundle is in
@@ -55,7 +56,11 @@ For _OSX_:
 
 ### The console key does not open the console. How to fix?
 This is a side effect of the move to SDL.
-Start the game once with the command line parameter: `+set in_kbd german`
+
+You can just open it by pressing `Shift` and `Escape`.
+
+Or you start the game once with the command line parameter: `+set in_kbd german`
+and open it with the key below Escape (`^` on German layout, `~` on US layout, etc)
 
 Current supported layouts are: `english` `french` `german` `italian` `spanish` `turkish`
 
