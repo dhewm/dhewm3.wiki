@@ -21,6 +21,11 @@ MD5 (d3xp/pak001.pk4) = 06fc9be965e345587064056bf22236d2
 
 Note that you have to patch your game to version v1.3.1 to obtain all files.
 
+#### Can I use the _Doom 3 BFG_ data files with _dhewm 3_?
+
+No. Doom 3 BFG uses different formats for the archives and the game data itself.  
+Try _[RBDoom3BFG](https://github.com/RobertBeckebans/RBDOOM-3-BFG/)_.
+
 ### Where do I need to put the game data files?
 
 Each mod keeps its data files in its own sub directory relative to the so called `BASEPATH`. For the original game the sub directory is named `base` and the expansion is named `d3xp`.
