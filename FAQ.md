@@ -89,5 +89,5 @@ Anyway, **the workaround** is to start the game with `./dhewm3 +set in_tty 0`
 
 ... and the backtrace shows something about libogg/libvorbis.  
 This is a bug in libvorbis3 1.3.4-2 and earlier in debian (and possibly derived Distros like Ubuntu), caused by a patch that debian applied.  
-See https://github.com/dhewm/dhewm3/issues/104 and https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=782831
-Try updating libvorbis or building your own and anforce its usage with LD_LIBRARY_PATH or something.
+See https://github.com/dhewm/dhewm3/issues/104 and https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=782831  
+Try updating libvorbis or building your own and enforce its usage with LD_LIBRARY_PATH or something.
