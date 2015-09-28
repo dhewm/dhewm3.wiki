@@ -88,6 +88,6 @@ Anyway, **the workaround** is to start the game with `./dhewm3 +set in_tty 0`
 ### It crashes in the first level, near an info terminal showing a video
 
 ... and the backtrace shows something about libogg/libvorbis.  
-This is a bug in libvorbis3 1.3.4-2 and earlier in debian (and possibly derived Distros like Ubuntu), caused by a patch that debian applied.  
+This is a bug in libvorbisfile3 1.3.4-2 and earlier in debian (and possibly derived Distros like Ubuntu), caused by a patch that debian applied.  
 See https://github.com/dhewm/dhewm3/issues/104 and https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=782831  
-Try updating libvorbis or building your own and enforce its usage with LD_LIBRARY_PATH or something.
+Try updating libvorbisfile or building your own and enforce its usage with LD_LIBRARY_PATH or something.
