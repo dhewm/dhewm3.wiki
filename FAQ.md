@@ -32,10 +32,10 @@ extract the needed files from the official 1.3.1 patch for Linux with:
 
 First you need to buy the game (and the Resurrection of Evil Addon, if you want that too), of course.
 
-On Windows, just install it and copy the game data from there (see above for what files are needed).
+On **Windows**, *just install* it and copy the game data from there (see above for what files are needed).
 
-On Linux/OSX unfortunately you can't just install the game, it's Windows-only on Steam.  
-However, you can open the Steam Console (launch steam with -console or try steam://open/console in a web browser) and enter the following:  
+On **Linux/OSX** unfortunately you can't just install the game, it's Windows-only on Steam.  
+However, you can open the ***Steam Console*** (launch steam with `steam -console` or try [`steam://open/console`](steam://open/console) in a web browser) and enter the following:  
  `download_depot <appid> <depotid>`
 
 This will download the base game files to a path similar to (the path cannot be configured):  
