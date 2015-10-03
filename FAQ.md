@@ -26,8 +26,7 @@ on the disks, the other files are from the patch. If you bought it on Steam it s
 
 On Linux (and probably other Unix-like systems and maybe even Windows with a mingw shell) you can
 extract the needed files from the official 1.3.1 patch for Linux with:  
-`sh /path/to/doom3-linux-1.3.1.1304.x86.run --tar xvf --wildcards base/pak* d3xp/
-pak*`
+`sh /path/to/doom3-linux-1.3.1.1304.x86.run --tar xvf --wildcards base/pak* d3xp/pak*`
 
 #### Can I use the _Doom 3 BFG_ data files with _dhewm 3_?
 
