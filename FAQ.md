@@ -28,6 +28,35 @@ On Linux (and probably other Unix-like systems and maybe even Windows with a min
 extract the needed files from the official 1.3.1 patch for Linux with:  
 `sh /path/to/doom3-linux-1.3.1.1304.x86.run --tar xvf --wildcards base/pak* d3xp/pak*`
 
+#### How do I get the files using Steam?
+
+First you need to buy the game (and the Resurrection of Evil Addon, if you want that too), of course.
+
+On Windows, just install it and copy the game data from there (see above for what files are needed).
+
+On Linux/OSX unfortunately you can't just install the game, it's Windows-only on Steam.  
+However, you can open the Steam Console (launch steam with -console or try steam://open/console in a web browser) and enter the following:  
+ `download_depot <appid> <depotid>`
+
+This will download the base game files to a path similar to (the path cannot be configured):  
+ `~/.steam/root/ubuntu12_32/steamapps/content/app_<appid>/depot_<depotid>/`
+
+For Doom3 the AppID is **9050** and the DepotID is **9051**.  
+For Resurrection of Evil the AppID is 9070 and the DepotID is 9071.
+
+So in the Steam Console you'd enter:  
+ `download_depot 9050 9051`  
+for Doom3 and  
+`download_depot 9070 9071`  
+for Resurrection of Evil.
+
+It'll tell you when it's done, it'll look like:
+```
+] download_depot 9050 9051
+Downloading 1491 MB ... 
+Depot download complete : /path/to/Steam/ubuntu12_32\steamapps\content\app_9050\depot_9051
+```
+
 #### Can I use the _Doom 3 BFG_ data files with _dhewm 3_?
 
 No. Doom 3 BFG uses different formats for the archives and the game data itself.  
