@@ -21,6 +21,14 @@ MD5 (d3xp/pak001.pk4) = 06fc9be965e345587064056bf22236d2
 
 Note that you have to patch your game to version v1.3.1 to obtain all files.
 
+If you bought the game on CDs/DVD, base/pak000.pk4 - pak004.pk4 and d3xp/pak000.pk4 can be found
+on the disks, the other files are from the patch. If you bought it on Steam it should already be fully patched.
+
+On Linux (and probably other Unix-like systems and maybe even Windows with a mingw shell) you can
+extract the needed files from the official 1.3.1 patch for Linux with:  
+`sh /path/to/doom3-linux-1.3.1.1304.x86.run --tar xvf --wildcards base/pak* d3xp/
+pak*`
+
 #### Can I use the _Doom 3 BFG_ data files with _dhewm 3_?
 
 No. Doom 3 BFG uses different formats for the archives and the game data itself.  
