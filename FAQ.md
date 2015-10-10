@@ -25,8 +25,10 @@ If you bought the game on CDs/DVD, base/pak000.pk4 - pak004.pk4 and d3xp/pak000.
 on the disks, the other files are from the patch. If you bought it on Steam it should already be fully patched.
 
 On Linux (and probably other Unix-like systems and maybe even Windows with a mingw shell) you can
-extract the needed files from the official 1.3.1 patch for Linux with:  
-`sh /path/to/doom3-linux-1.3.1.1304.x86.run --tar xvf --wildcards base/pak* d3xp/pak*`
+extract the needed files from the official 1.3.1 patch for Linux with:
+```
+sh /path/to/doom3-linux-1.3.1.1304.x86.run --tar xvf --wildcards base/pak* d3xp/pak*
+```
 
 #### How do I get the files using Steam?
 
@@ -34,32 +36,18 @@ First you need to buy the game (and the Resurrection of Evil Addon, if you want 
 
 On **Windows**, *just install* it and copy the game data from there (see above for what files are needed).
 
-**UPDATE:** *Unfortunately, downloading it with `download_depot` doesn't seem to work, the data files seem corrupted (some bytes missing at the end at least?). Things are downloaded that look right at first sight, but the .pk4 files are no valid zip files and have the wrong md5sums. See https://github.com/dhewm/dhewm3/issues/123  
-So you'll have to use the Windows version of Steam, install Doom3 there and copy the files from the Steam dir. If you don't use Windows, Wine should be able to run Steam; winetricks helps with installing it.  
-Sorry for the inconvenience and I'd be grateful for fixes.*
+On **Linux/OSX** unfortunately you can't just install the game, it's Windows-only on Steam.  
+However, you can still download the game with **[SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD)**.  
+See [this description for Linux](https://developer.valvesoftware.com/wiki/SteamCMD#Linux) or [here for OS X](https://developer.valvesoftware.com/wiki/SteamCMD#OS_X) on how to install SteamCMD on your system. You won't have to create a new user.
 
-~~On **Linux/OSX** unfortunately you can't just install the game, it's Windows-only on Steam.  
-However, you can open the ***Steam Console*** (launch steam with `steam -console` or try [`steam://open/console`](steam://open/console) in a web browser) and enter the following:  
- `download_depot <appid> <depotid>`~~
-
-~~This will download the base game files to a path similar to (the path cannot be configured):  
- `~/.steam/root/ubuntu12_32/steamapps/content/app_<appid>/depot_<depotid>/`~~
-
-~~For Doom3 the AppID is **9050** and the DepotID is **9051**.  
-For Resurrection of Evil the AppID is 9070 and the DepotID is 9071.~~
-
-~~So in the Steam Console you'd enter:  
- `download_depot 9050 9051`  
-for Doom3 and  
-`download_depot 9070 9071`  
-for Resurrection of Evil.~~
-
-~~It'll tell you when it's done, it'll look like:~~
+Then you can download doom3 with  
 ```
-] download_depot 9050 9051
-Downloading 1491 MB ... 
-Depot download complete : /path/to/Steam/ubuntu12_32\steamapps\content\app_9050\depot_9051
-```
+./steamcmd.sh +@sSteamCmdForcePlatformType windows +login <YOUR_STEAM_LOGIN_NAME> +force_install_dir ./doom3/ +app_update 9050 validate +quit
+```  
+(replace `<YOUR_STEAM_LOGIN_NAME>` with your steam login name)  
+When it's done you should have the normal windows installation of doom3 in `./doom3/` and the needed files in `./doom3/base/`  
+It should be possible to get the *Resurection of Evil* data in the same way, by replacing `9050` with `9070`.  
+That number is the "AppID" of Doom3/RoE; if you wanna use this to get the AppID other games you own, you can look up the AppID at https://steamdb.info/
 
 #### Can I use the _Doom 3 BFG_ data files with _dhewm 3_?
 
@@ -79,8 +67,8 @@ For _Windows_:
 
 For _*nix_:
 * The data directory which was configured at compile time (`$CMAKE_INSTALL_PREFIX/share/dhewm3`; the default is `/usr/local/share/dhewm3`)
-* The default _Doom 3_ installation directory `/usr/local/games/doom3` (if you have installed the game from CD)
 * Next to the binary `dhewm3`
+* The default _Doom 3_ installation directory `/usr/local/games/doom3` (if you have installed the game from CD)
 
 For _OSX_:
 * The directory the bundle is in
