@@ -47,7 +47,7 @@ Then you can download doom3 with
 (replace `<YOUR_STEAM_LOGIN_NAME>` with your steam login name)  
 When it's done you should have the normal windows installation of doom3 in `./doom3/` and the needed files in `./doom3/base/`  
 It should be possible to get the *Resurection of Evil* data in the same way, by replacing `9050` with `9070`.  
-That number is the "AppID" of Doom3/RoE; if you wanna use this to get the AppID other games you own, you can look up the AppID at https://steamdb.info/
+That number is the "AppID" of Doom3/RoE; if you wanna use this to get the data of other games you own, you can look up the AppID at https://steamdb.info/
 
 #### Can I use the _Doom 3 BFG_ data files with _dhewm 3_?
 
