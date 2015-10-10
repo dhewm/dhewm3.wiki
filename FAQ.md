@@ -34,9 +34,9 @@ First you need to buy the game (and the Resurrection of Evil Addon, if you want 
 
 On **Windows**, *just install* it and copy the game data from there (see above for what files are needed).
 
-**UPDATE:** *Unfortunately, downloading it with `download_depot` doesn't seem to work, maybe the data files are still encrypted or something. Things are downloaded that look right at first sight, but the .pk4 files are not actually zip files and have the wrong md5sum. See https://github.com/dhewm/dhewm3/issues/123  
-So you'll have to download with the Windows version of Steam (either on Windows or using Wine) :-/  
-Sorry for the inconvenience and I'd be grateful for fixes (if there's any way to decode the files or something).*
+**UPDATE:** *Unfortunately, downloading it with `download_depot` doesn't seem to work, the data files seem corrupted (some bytes missing at the end at least?). Things are downloaded that look right at first sight, but the .pk4 files are no valid zip files and have the wrong md5sums. See https://github.com/dhewm/dhewm3/issues/123  
+So you'll have to use the Windows version of Steam, install Doom3 there and copy the files from the Steam dir. If you don't use Windows, Wine should be able to run Steam; winetricks helps with installing it.  
+Sorry for the inconvenience and I'd be grateful for fixes.*
 
 ~~On **Linux/OSX** unfortunately you can't just install the game, it's Windows-only on Steam.  
 However, you can open the ***Steam Console*** (launch steam with `steam -console` or try [`steam://open/console`](steam://open/console) in a web browser) and enter the following:  
