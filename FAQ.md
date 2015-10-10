@@ -34,23 +34,27 @@ First you need to buy the game (and the Resurrection of Evil Addon, if you want 
 
 On **Windows**, *just install* it and copy the game data from there (see above for what files are needed).
 
-On **Linux/OSX** unfortunately you can't just install the game, it's Windows-only on Steam.  
+**UPDATE:** *Unfortunately, downloading it with `download_depot` doesn't seem to work, maybe the data files are still encrypted or something. Things are downloaded that look right at first sight, but the .pk4 files are not actually zip files and have the wrong md5sum. See https://github.com/dhewm/dhewm3/issues/123  
+So you'll have to download with the Windows version of Steam (either on Windows or using Wine) :-/  
+Sorry for the inconvenience and I'd be grateful for fixes (if there's any way to decode the files or something).*
+
+~~On **Linux/OSX** unfortunately you can't just install the game, it's Windows-only on Steam.  
 However, you can open the ***Steam Console*** (launch steam with `steam -console` or try [`steam://open/console`](steam://open/console) in a web browser) and enter the following:  
- `download_depot <appid> <depotid>`
+ `download_depot <appid> <depotid>`~~
 
-This will download the base game files to a path similar to (the path cannot be configured):  
- `~/.steam/root/ubuntu12_32/steamapps/content/app_<appid>/depot_<depotid>/`
+~~This will download the base game files to a path similar to (the path cannot be configured):  
+ `~/.steam/root/ubuntu12_32/steamapps/content/app_<appid>/depot_<depotid>/`~~
 
-For Doom3 the AppID is **9050** and the DepotID is **9051**.  
-For Resurrection of Evil the AppID is 9070 and the DepotID is 9071.
+~~For Doom3 the AppID is **9050** and the DepotID is **9051**.  
+For Resurrection of Evil the AppID is 9070 and the DepotID is 9071.~~
 
-So in the Steam Console you'd enter:  
+~~So in the Steam Console you'd enter:  
  `download_depot 9050 9051`  
 for Doom3 and  
 `download_depot 9070 9071`  
-for Resurrection of Evil.
+for Resurrection of Evil.~~
 
-It'll tell you when it's done, it'll look like:
+~~It'll tell you when it's done, it'll look like:~~
 ```
 ] download_depot 9050 9051
 Downloading 1491 MB ... 
