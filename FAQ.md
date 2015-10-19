@@ -25,7 +25,7 @@ If you bought the game on CDs/DVD, base/pak000.pk4 - pak004.pk4 and d3xp/pak000.
 on the disks, the other files are from the patch. If you bought it on Steam it should already be fully patched.
 
 On Linux (and probably other Unix-like systems and maybe even Windows with a mingw shell) you can
-extract the needed files from the official 1.3.1 patch for Linux with:
+extract the needed files from [the official 1.3.1 patch for Linux](http://files.holarse-linuxgaming.de/native/Spiele/Doom%203/doom3-linux-1.3.1.1304.x86.run) with:
 ```
 sh /path/to/doom3-linux-1.3.1.1304.x86.run --tar xvf --wildcards base/pak* d3xp/pak*
 ```
