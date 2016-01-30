@@ -118,4 +118,18 @@ Anyway, **the workaround** is to start the game with `./dhewm3 +set in_tty 0`
 ... and the backtrace shows something about libogg/libvorbis.  
 This is a bug in libvorbisfile3 1.3.4-2 and earlier in debian (and possibly derived Distros like Ubuntu), caused by a patch that debian applied.  
 See https://github.com/dhewm/dhewm3/issues/104 and https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=782831  
-Try updating libvorbisfile or building your own and enforce its usage with LD_LIBRARY_PATH or something.
+Try updating libvorbisfile or building and launching with a fixed version as described below:
+
+On Ubuntu Wily, you can a tarball of libvorbis 1.3.4 source from [its launchpad page](https://launchpad.net/vorbis/+milestone/1.3.4), and then build with something like:
+```
+tar xvf libvorbis-1.3.4.tar.gz
+cd libvorbis-1.3.4
+./configure
+make
+sudo make install
+```
+
+To use the fixed version instead Wily's version, set your `LD_LIBRARY_PATH` when launching `dhewm3`:
+```
+LD_LIBRARY_PATH=/usr/local/lib dhewm3
+```
