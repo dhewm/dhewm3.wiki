@@ -58,7 +58,7 @@ Try _[RBDoom3BFG](https://github.com/RobertBeckebans/RBDOOM-3-BFG/)_.
 
 Each mod keeps its data files in its own sub directory relative to the so called `BASEPATH`. For the original game the sub directory is named `base` and the expansion is named `d3xp`.
 
-_dhewm 3_ tries to find the `BASEDIR` in the following order:
+_dhewm 3_ tries to find the `BASEPATH` in the following order:
 
 For _Windows_:
 * Next to the binary `dhewm3.exe`
@@ -72,6 +72,9 @@ For _*nix_:
 
 For _OSX_:
 * The directory the bundle is in
+
+You can also tell dhewm3 which folder to use as basepath with the `fs_basepath` commandline option, like  
+`./dhewm3 +set fs_basepath /home/HansWerner/Games/doom3`
 
 Data files can also be placed in the savegame folder (see below). These will always take precedence over the paths listed above on all platforms.
 
