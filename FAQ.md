@@ -90,6 +90,13 @@ For _*nix_:
 For _OSX_:
 * `Library/Application Support/dhewm3` in your home directory
 
+#### Can I use my existing savegames from original Doom3?
+
+This isn't tested much, but [seems to work](https://github.com/dhewm/dhewm3/issues/216).
+Just copy them to the right folders (see question right above this one).
+* On Linux you can find the old Savegames in `$HOME/.doom3/base/savegames/` (or `d3xp` or some mod name instead of `base`), so copy the savegame folder to `$XDG_DATA_HOME/dhewm3/base/`
+* On Windows the savegames are in the installation directory (for example `Doom 3\base\savegames\`). Move the `savegames` folder to `My Documents\My Games\dhewm3\base\`.
+
 ### The console key does not open the console. How to fix?
 This is a side effect of the move to SDL.
 
