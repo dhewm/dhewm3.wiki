@@ -114,14 +114,15 @@ Just enable `EAX 4.0 HD` in the system options.
 
 ### Is the Demo Version of Doom3 supported?
 
-No.
+Yes, but only in [dhewm3 1.5.1pre1 and newer](https://github.com/dhewm/dhewm3/releases/).
 
 ### The game freezes on startup
 
-This problem so far has only be observed with Chromebooks, I could imagine it happening on other ARM based devices as well, even though I couldn't figure out why exactly it happens (see https://github.com/dhewm/dhewm3/issues/102).
-It seems to hang while showing "loading menu".
+~~This problem so far has only be observed with Chromebooks, I could imagine it happening on other ARM based devices as well, even though I couldn't figure out why exactly it happens (see https://github.com/dhewm/dhewm3/issues/102).
+It seems to hang while showing "loading menu".~~  
+~~Anyway, **the workaround** is to start the game with `./dhewm3 +set in_tty 0`~~
 
-Anyway, **the workaround** is to start the game with `./dhewm3 +set in_tty 0`
+**UPDATE:** This bug is fixed in [dhewm3 1.5.0 and newer](https://github.com/dhewm/dhewm3/releases/).
 
 ### It crashes in the first level, near an info terminal showing a video
 
