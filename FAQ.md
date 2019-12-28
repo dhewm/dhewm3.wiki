@@ -116,6 +116,12 @@ Just enable `EAX 4.0 HD` in the system options.
 
 Yes, but only in [dhewm3 1.5.1pre1 and newer](https://github.com/dhewm/dhewm3/releases/).
 
+### Does it work on Raspberry Pi?
+
+Not really.  
+It doesn't seem to work at all on **Raspberry Pi 3 and older** (you might get it to display the main menu but it will crash once you try to start the actual game).  
+It *does* work on **Raspberry Pi 4** (at least the 4GB version, I haven't tested others) but the performance is really poor.
+
 ### The game freezes on startup
 
 ~~This problem so far has only be observed with Chromebooks, I could imagine it happening on other ARM based devices as well, even though I couldn't figure out why exactly it happens (see https://github.com/dhewm/dhewm3/issues/102).
