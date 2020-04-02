@@ -36,9 +36,11 @@ First you need to buy the game (and the Resurrection of Evil Addon, if you want 
 
 On **Windows**, *just install* it and copy the game data from there (see above for what files are needed).
 
-On **Linux/OSX** unfortunately you can't just install the game, it's Windows-only on Steam.  
+On **Linux**, the process is the same, but since the game is Windows-only on Steam, you may need to change a setting before Steam will let you install it. Open the Steam settings, go to the "Steam Play" section, and make sure "Enable Steam Play for all titles" is checked. Then, simply proceed as you would on Windows. (Note that changing this setting will enable all Windows titles to be downloaded, not just Doom 3, so you might want to disable it after it's finished downloading to avoid confusion.)
+
+On **macOS**, Steam Play is not available, so unfortunately you can't just install the game.
 However, you can still download the game with **[SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD)**.  
-See [this description for Linux](https://developer.valvesoftware.com/wiki/SteamCMD#Linux) or [here for OS X](https://developer.valvesoftware.com/wiki/SteamCMD#OS_X) on how to install SteamCMD on your system. You won't have to create a new user.
+[this description](https://developer.valvesoftware.com/wiki/SteamCMD#OS_X) on how to install SteamCMD on your system. You won't have to create a new user.
 
 Then you can download doom3 with  
 ```
