@@ -152,3 +152,8 @@ To use the fixed version instead Wily's version, set your `LD_LIBRARY_PATH` when
 ```
 LD_LIBRARY_PATH=/usr/local/lib dhewm3
 ```
+
+### What's with the name
+
+dhewm3 was started by the amazing [dhewg](https://github.com/dhewg), who did all of the hard work of porting Doom3 to SDL, OpenAL and to be 64bit-compatible.  
+So "dhewm3" is a contraction of "dhewg's Doom3".
