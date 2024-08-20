@@ -80,14 +80,14 @@ You can also tell dhewm3 which folder to use as basepath with the `fs_basepath` 
 
 Data files can also be placed in the savegame folder (see below). These will always take precedence over the paths listed above on all platforms.
 
-### Where do I find the config files and savegames?
+### Where do I find the config files and savegames and dhewm3log.txt?
 
 For _Windows_:
 * `My Games\dhewm3` in your localized `My Documents`
 
 For _*nix_:
 * config files: `$XDG_CONFIG_HOME/dhewm3` (default: `$HOME/.config/dhewm3`)
-* savegames: `$XDG_DATA_HOME/dhewm3` (default: `$HOME/.local/share/dhewm3`)
+* savegames and **dhewm3log.txt**: `$XDG_DATA_HOME/dhewm3` (default: `$HOME/.local/share/dhewm3`)
 
 For _OSX_:
 * `Library/Application Support/dhewm3` in your home directory
