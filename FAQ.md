@@ -124,34 +124,13 @@ Not really.
 It doesn't seem to work at all on **Raspberry Pi 3 and older** (you might get it to display the main menu but it will crash once you try to start the actual game).  
 It *does* work on **Raspberry Pi 4** (at least the 4GB version, I haven't tested others) but the performance is really poor.
 
-### The game freezes on startup
+### Performance on my laptop is bad!
 
-~~This problem so far has only be observed with Chromebooks, I could imagine it happening on other ARM based devices as well, even though I couldn't figure out why exactly it happens (see https://github.com/dhewm/dhewm3/issues/102).
-It seems to hang while showing "loading menu".~~  
-~~Anyway, **the workaround** is to start the game with `./dhewm3 +set in_tty 0`~~
+If it has two GPUs, iGPU that's part of the CPU and a dedicated GPU, make sure the dedicated GPU is used for dhewm3.  
+How that's done exactly depends on your operating system and GPU vendor.  
+On Windows it might also help to tell Windows to run it in "High Performance" mode, see https://github.com/dhewm/dhewm3/issues/559#issuecomment-1960955134
 
-**UPDATE:** This bug is fixed in [dhewm3 1.5.0 and newer](https://github.com/dhewm/dhewm3/releases/).
-
-### It crashes in the first level, near an info terminal showing a video
-
-... and the backtrace shows something about libogg/libvorbis.  
-This is a bug in libvorbisfile3 1.3.4-2 and earlier in debian (and possibly derived Distros like Ubuntu), caused by a patch that debian applied.  
-See https://github.com/dhewm/dhewm3/issues/104 and https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=782831  
-Try updating libvorbisfile or building and launching with a fixed version as described below:
-
-On Ubuntu Wily, you can a tarball of libvorbis 1.3.4 source from [its launchpad page](https://launchpad.net/vorbis/+milestone/1.3.4), and then build with something like:
-```
-tar xvf libvorbis-1.3.4.tar.gz
-cd libvorbis-1.3.4
-./configure
-make
-sudo make install
-```
-
-To use the fixed version instead Wily's version, set your `LD_LIBRARY_PATH` when launching `dhewm3`:
-```
-LD_LIBRARY_PATH=/usr/local/lib dhewm3
-```
+Apart from the GPU issue, things tend to run smoother on laptops when their power supply is plugged in, because then they often disable some energy saving features that are active when running from battery.
 
 ### What's with the name
 
