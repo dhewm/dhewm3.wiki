@@ -130,6 +130,9 @@ If it has two GPUs, iGPU that's part of the CPU and a dedicated GPU, make sure t
 How that's done exactly depends on your operating system and GPU vendor.  
 On Windows it might also help to tell Windows to run it in "High Performance" mode, see https://github.com/dhewm/dhewm3/issues/559#issuecomment-1960955134
 
+On startup dhewm3 logs the used *OpenGL renderer*, which usually names active GPU.  
+From dhewm3 1.5.5 on, the *dhewm3 Settings Menu* (usually opened with F10 or by entering `dhewm3Settings` in the console) also shows this OpenGL information at the bottom of its *Video Options* tab.
+
 Apart from the GPU issue, things tend to run smoother on laptops when their power supply is plugged in, because then they often disable some energy saving features that are active when running from battery.
 
 ### What's with the name
