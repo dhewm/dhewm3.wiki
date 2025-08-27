@@ -139,3 +139,13 @@ Apart from the GPU issue, things tend to run smoother on laptops when their powe
 
 dhewm3 was started by the amazing [dhewg](https://github.com/dhewg), who did all of the hard work of porting Doom3 to SDL, OpenAL and to be 64bit-compatible.  
 So "dhewm3" is a contraction of "dhewg's Doom3".
+
+### Why are there no official 64bit builds for Windows?
+
+The official releases for Windows are 32bit for several reasons:
+* Doom3 has hand-optimized assembly code for 32bit x86 on Windows, so 32bit Windows builds might run faster than 64bit builds
+* I only want one kind of binaries for official Windows build, as long as that's feasible (and it is, those 32bit binaries run just fine on Win64)
+  - That's less work for me - the release binaries are built and tested manually
+  - This reduces possible confusion for mod DLLs (mixing 64bit dhewm3.exe and 32bit sikkmod.dll or whatever - or vice versa - doesn't work)
+  - Yes, nowadays 32bit Windows isn't that relevant anymore (not sure if even still officially supported?), but when dhewm3 started it very much was, so shipping only 64bit binaries would've been a bad idea
+
