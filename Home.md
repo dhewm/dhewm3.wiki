@@ -16,7 +16,7 @@ altering the original gameplay.
 
 **The project is hosted at:** https://github.com/dhewm
 
-**Download the latest release:** [https://github.com/dhewm/dhewm3/releases/latest](https://linkify.me/l867Bsk)
+**Download the latest release:** https://github.com/dhewm/dhewm3/releases/latest
 
 **Consult the FAQ at:** https://github.com/dhewm/dhewm3/wiki/FAQ
 
