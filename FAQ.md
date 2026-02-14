@@ -1,3 +1,8 @@
+### How can I configure ...
+
+Try the **dhewm3 Settings menu**, it allows configuring a lot of things missing in the regular main menu.  
+It can usually be opened with `F10`, if that fails open the console (`Shift+Esc`) and enter `dhewm3Settings`.
+
 ### Which game data files are required?
 
 Data files for the original _Doom 3_, including the MD5 hash:
